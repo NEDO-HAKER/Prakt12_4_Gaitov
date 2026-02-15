@@ -1,0 +1,11 @@
+C:\Users\dokke\source\repos\Prak12_4_Gaitov\Prak12_4_Gaitov\bin\Debug\Prak12_4_Gaitov.exe.config
+C:\Users\dokke\source\repos\Prak12_4_Gaitov\Prak12_4_Gaitov\bin\Debug\Prak12_4_Gaitov.exe
+C:\Users\dokke\source\repos\Prak12_4_Gaitov\Prak12_4_Gaitov\bin\Debug\Prak12_4_Gaitov.pdb
+C:\Users\dokke\source\repos\Prak12_4_Gaitov\Prak12_4_Gaitov\obj\Debug\Prak12_4_Gaitov.csproj.AssemblyReference.cache
+C:\Users\dokke\source\repos\Prak12_4_Gaitov\Prak12_4_Gaitov\obj\Debug\Prak12_4_Gaitov.Form1.resources
+C:\Users\dokke\source\repos\Prak12_4_Gaitov\Prak12_4_Gaitov\obj\Debug\Prak12_4_Gaitov.Properties.Resources.resources
+C:\Users\dokke\source\repos\Prak12_4_Gaitov\Prak12_4_Gaitov\obj\Debug\Prak12_4_Gaitov.csproj.GenerateResource.cache
+C:\Users\dokke\source\repos\Prak12_4_Gaitov\Prak12_4_Gaitov\obj\Debug\Prak12_4_Gaitov.csproj.CoreCompileInputs.cache
+C:\Users\dokke\source\repos\Prak12_4_Gaitov\Prak12_4_Gaitov\obj\Debug\Prak12_4_Gaitov.exe
+C:\Users\dokke\source\repos\Prak12_4_Gaitov\Prak12_4_Gaitov\obj\Debug\Prak12_4_Gaitov.pdb
+C:\Users\dokke\source\repos\Prak12_4_Gaitov\Prak12_4_Gaitov\obj\Debug\Prak12_4_Gaitov.exe.config
